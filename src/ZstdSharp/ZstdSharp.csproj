@@ -45,7 +45,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="InlineMethod.Fody" Version="0.8.4" PrivateAssets="all" />
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="8.0.0" PrivateAssets="All" />
+    <!-- Use the SDK's built-in Source Link. Version 8.0.0 cannot read SHA-256 repositories. -->
   </ItemGroup>
 
 </Project>
